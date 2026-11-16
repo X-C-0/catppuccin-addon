@@ -25,13 +25,21 @@ public enum CatppuccinBuiltinIcons {
     BOOKMARK_NO,
     BOOKMARK_YES,
     BRUSH,
+    CATPPUCCIN,
+    CLOCK,
+    CLOUD,
     COPY,
     CUBE,
     EDIT,
     EYE,
+    FLASK,
+    GAUGE,
     GRID,
+    HEART,
     IMPORT,
     LINK,
+    MAP_POINT,
+    METEOR,
     MINUS,
     MOUSE,
     MOVEMENT,
@@ -41,7 +49,10 @@ public enum CatppuccinBuiltinIcons {
     QUESTION_MARK,
     RESET,
     SEARCH,
+    SERVER,
     SETTING,
+    SIGNAL,
+    STOPWATCH,
     SWORD,
     TICK;
 
@@ -49,12 +60,14 @@ public enum CatppuccinBuiltinIcons {
     private GuiTexture texture;
 
     CatppuccinBuiltinIcons() {
-        this.path = "textures/icons/gui/" + name().toLowerCase(Locale.ROOT) + ".png";
+        this.path = "textures/icons/" + name().toLowerCase(Locale.ROOT) + ".png";
     }
 
     public static void init() {
-        for (CatppuccinBuiltinIcons icon : values())
+        for (CatppuccinBuiltinIcons icon : values()) {
             icon.initIcon();
+            CatppuccinIcons.registerIcon(icon.name().toLowerCase(Locale.ROOT), icon.texture());
+        }
 
         // Init icons for Meteor
         CatppuccinIcons.registerCategoryIcon(Categories.Combat.name, SWORD.texture());

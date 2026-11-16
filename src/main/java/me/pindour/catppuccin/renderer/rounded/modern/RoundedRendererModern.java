@@ -19,7 +19,7 @@ public class RoundedRendererModern implements RoundedRendererInternal {
 
     @Override
     public void begin() {
-        roundedMesh.begin();
+        if (!roundedMesh.isBuilding()) roundedMesh.begin();
     }
 
     @Override
@@ -38,6 +38,8 @@ public class RoundedRendererModern implements RoundedRendererInternal {
                        Color fillColor,
                        Outline outline,
                        Shadow shadow) {
+
+        if (!roundedMesh.isBuilding()) roundedMesh.begin();
 
         double padX = shadow.padX();
         double padY = shadow.padY();

@@ -2,6 +2,7 @@ package me.pindour.catppuccin;
 
 import me.pindour.catppuccin.api.render.shape.RoundedRect;
 import me.pindour.catppuccin.gui.themes.catppuccin.CatppuccinGuiTheme;
+import me.pindour.catppuccin.hud.CatppuccinHudRegistry;
 import com.mojang.logging.LogUtils;
 import me.pindour.catppuccin.renderer.CatppuccinRenderer;
 import meteordevelopment.meteorclient.addons.MeteorAddon;
@@ -21,6 +22,8 @@ public class CatppuccinAddon extends MeteorAddon {
         GuiThemes.add(new CatppuccinGuiTheme());
 
         RoundedRect.get().registerRenderer(CatppuccinRenderer.get());
+
+        CatppuccinHudRegistry.init();
     }
 
     public static Identifier identifier(String path) {
