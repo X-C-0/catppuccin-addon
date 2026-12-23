@@ -129,7 +129,6 @@ CatppuccinIcons.registerTabIcon(YourAddonTab.class, texture);
 
 ## 💬 Support
 
-- Find me on Meteor's discord (`@Pindour`) or join my silly [Discord Server](https://discord.gg/njM9JFPnT5) if you want to hang out.
 - Found a bug? Open an [Issue](https://github.com/X-C-0/catppuccin-addon/issues) (please include logs/screenshots).
 
 <p align="center">
