@@ -129,6 +129,7 @@ CatppuccinIcons.registerTabIcon(YourAddonTab.class, texture);
 
 ## 💬 Support
 
+- Add me on discord (`@P1nd0ur`) 
 - Found a bug? Open an [Issue](https://github.com/X-C-0/catppuccin-addon/issues) (please include logs/screenshots).
 
 <p align="center">
